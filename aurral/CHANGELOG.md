@@ -1,3 +1,6 @@
+## 3.0.1.1 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/aurral-{arch}, upstream version: 3.0.1.1)
+
 ## 1.76.42 (2026-06-01)
 - Update to latest version from lklynet/aurral (changelog : https://github.com/lklynet/aurral/releases)
 

@@ -1,3 +1,6 @@
+## 4.11.0.13 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/emby-{arch}, upstream version: 4.11.0.13)
+
 ## 4.11.0.8 (2026-10-17)
 - Update to latest version from linuxserver/docker-emby (changelog : https://github.com/linuxserver/docker-emby/releases)
 ## 4.11.0.1 (2026-09-19)

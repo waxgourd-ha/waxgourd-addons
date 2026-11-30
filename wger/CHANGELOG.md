@@ -1,3 +1,6 @@
+## 2.8.0.2 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/wger-{arch}, upstream version: 2.8.0.2)
+
 ## 2.8.0-dev.1.3 (2026-10-20)
 
 - Fix the PowerSync SQLite import failing with `CommandError: Unknown model: admin.logentry`, which kept wger from starting. wger does not install Django's admin app, so the import no longer asks `dumpdata` to exclude its log table (#3134).

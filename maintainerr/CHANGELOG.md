@@ -1,3 +1,6 @@
+## 3.33.0 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/maintainerr-{arch}, upstream version: 3.33.0)
+
 ## 3.32.0 (2026-11-09)
 - Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/maintainerr-{arch}, upstream version: 3.32.0)
 

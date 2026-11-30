@@ -1,3 +1,6 @@
+## 1.91.1 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/autobrr-{arch}, upstream version: 1.91.1)
+
 ## 1.87.0 (2026-09-30)
 - Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/autobrr-{arch}, upstream version: 1.87.0)
 

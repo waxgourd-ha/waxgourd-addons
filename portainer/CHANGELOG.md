@@ -1,3 +1,6 @@
+## 2.45.4 (2026-11-27)
+- Update to latest version from portainer/portainer (changelog : https://github.com/portainer/portainer/releases)
+
 ## 2.45.3 (2026-11-09)
 
 - Update to latest version from portainer/portainer (changelog : https://github.com/portainer/portainer/releases)

@@ -1,3 +1,6 @@
+## 1.6.2.1 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/bazarr-{arch}, upstream version: 1.6.2.1)
+
 ## 1.6.2 (2026-10-08)
 - Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/bazarr-{arch}, upstream version: 1.6.2)
 
