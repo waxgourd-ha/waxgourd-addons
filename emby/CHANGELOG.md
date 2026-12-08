@@ -1,3 +1,6 @@
+## 4.10.3.0 (2026-12-07)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/emby_stable-{arch}, upstream version: 4.10.3.0)
+
 ## 4.10.2.0 (2026-11-27)
 - Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/emby_stable-{arch}, upstream version: 4.10.2.0)
 

@@ -1,3 +1,6 @@
+## 2.8.0.3 (2026-12-07)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/wger-{arch}, upstream version: 2.8.0.3)
+
 ## 2.8.0.2 (2026-11-27)
 - Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/wger-{arch}, upstream version: 2.8.0.2)
 

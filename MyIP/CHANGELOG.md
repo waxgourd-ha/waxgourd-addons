@@ -1,3 +1,6 @@
+### v8.3.0 (2026-12-07)
+- Update to latest version from jason5ng32/MyIP (changelog : https://github.com/jason5ng32/MyIP/releases)
+
 ### v8.2.0 (2026-11-27)
 - Update to latest version from jason5ng32/MyIP (changelog : https://github.com/jason5ng32/MyIP/releases)
 

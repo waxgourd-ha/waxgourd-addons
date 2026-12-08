@@ -1,3 +1,6 @@
+## 2026.11.17 (2026-11-27)
+- Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/addons_updater-{arch}, upstream version: 2026.11.17)
+
 ## 2026.11 (2026-11-16)
 - Sync addon version with alexbelgium/hassio-addons (image: ghcr.io/alexbelgium/addons_updater-{arch}, upstream version: 2026.11)
 
