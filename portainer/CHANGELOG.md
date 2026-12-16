@@ -1,3 +1,9 @@
+## 2.45.5 (2026-12-11)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/portainer-{arch}, upstream version: 2.45.5)
+
+## 2.45.4.1 (2026-12-10)
+- Update to latest version from alexbelgium/hassio-addons (changelog : https://github.com/alexbelgium/hassio-addons/tree/master/portainer)
+
 ## 2.45.4 (2026-11-27)
 - Update to latest version from portainer/portainer (changelog : https://github.com/portainer/portainer/releases)
 

@@ -7,6 +7,8 @@ backup_exclude:
 description: 轻松管理您的Docker环境
 docker_api: true
 hassio_api: true
+environment:
+  CSRF_ALLOW_NO_ORIGIN: "1"
 image: ghcr.io/alexbelgium/portainer-{arch}
 ingress: true
 ingress_port: 1337
@@ -42,5 +44,5 @@ schema:
 slug: portainer
 udev: true
 url: https://github.com/waxgourd-ha/waxgourd-addons
-version: 2.45.4
+version: 2.45.5
 boot: manual

@@ -1,3 +1,6 @@
+### 32.8.3 (2026-12-10)
+- Update to latest version from jgraph/docker-drawio (changelog : https://github.com/jgraph/docker-drawio/tags)
+
 ### 32.8.2 (2026-12-07)
 - Update to latest version from jgraph/docker-drawio (changelog : https://github.com/jgraph/docker-drawio/tags)
 

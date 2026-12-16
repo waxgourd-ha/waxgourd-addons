@@ -1,3 +1,6 @@
+## 6.7.17.1 (2026-12-15)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/fireflyiii-{arch}, upstream version: 6.7.17.1)
+
 ## 6.7.15 (2026-12-07)
 - Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/fireflyiii-{arch}, upstream version: 6.7.15)
 

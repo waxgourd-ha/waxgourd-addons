@@ -1,3 +1,6 @@
+## 2.3.12 (2026-12-15)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/fireflyiii_data_importer-{arch}, upstream version: 2.3.12)
+
 ## 2.3.10 (2026-12-07)
 - Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/fireflyiii_data_importer-{arch}, upstream version: 2.3.10)
 

@@ -1,3 +1,6 @@
+## 35.0.4 (2026-12-15)
+- Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/nextcloud_ocr-{arch}, upstream version: 35.0.4)
+
 ## 35.0.3.1 (2026-12-07)
 - Sync addon version with alexbelgium/hassio-addons (image: r.hassbus.com/alexbelgium/nextcloud_ocr-{arch}, upstream version: 35.0.3.1)
 
